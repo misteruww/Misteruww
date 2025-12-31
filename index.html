@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drippy Codeshop</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0b0b;
+    color: white;
+}
+
+header {
+    background: linear-gradient(90deg, #00f5ff, #6a00ff);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+header p {
+    opacity: 0.9;
+}
+
+.codes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.code-card {
+    background: #151515;
+    border: 2px solid #2a2a2a;
+    padding: 15px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.code-card:hover {
+    border-color: #00f5ff;
+    transform: scale(1.02);
+}
+
+.code-card h3 {
+    margin-top: 0;
+}
+
+.status {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+.available {
+    background: #00ff99;
+    color: black;
+}
+
+.sold {
+    background: #ff3c3c;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Drippy Codeshop</h1>
+    <p>Best codes. Clean drip. Graal style.</p>
+</header>
+
+<section class="codes">
+
+    <div class="code-card">
+        <h3>Red Drip Head</h3>
+        <p>High quality graal head</p>
+        <span class="status available">AVAILABLE</span>
+    </div>
+
+    <div class="code-card">
+        <h3>Dark Hoodie Body</h3>
+        <p>Limited edition body</p>
+        <span class="status sold">SOLD</span>
+    </div>
+
+    <div class="code-card">
+        <h3>Pixel Aura FX</h3>
+        <p>Custom effect</p>
+        <span class="status available">AVAILABLE</span>
+    </div>
+
+</section>
+
+<footer>
+    © 2025 Drippy Codeshop Inc
+</footer>
+
+</body>
+</html>
